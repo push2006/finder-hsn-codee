@@ -9,8 +9,8 @@
  "IN": {
   "fails": 0,
   "sig": "h:Wed, 18 Nov 2026 11:36:10 GMT",
-  "cand": null,
-  "n": 0,
+  "cand": "h:Wed, 18 Nov 2026 11:35:05 GMT",
+  "n": 1,
   "changedAt": "2026-11-23"
  },
  "US": {
@@ -28,23 +28,24 @@
  },
  "UK": {
   "fails": 0,
-  "sig": "d:a6f28413176119540660231ae223ac5983af5fb32309b45fd41b542bab849424",
-  "cand": "d:30c4e700dc326992e363ab9dd04ea3c9daece72fd6a6231e12fd90e47a30360c",
-  "n": 1,
-  "changedAt": "2026-11-26"
+  "sig": "d:30c4e700dc326992e363ab9dd04ea3c9daece72fd6a6231e12fd90e47a30360c",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-11-29"
  },
  "KR": {
   "fails": 0,
   "sig": "s:cfdcc883dfc837936ba0873811ae94b072acc58b399b075497c819042cad23fa",
-  "cand": "s:bc1600b9e832bf7e6c470da20145150a24f0d03030e20f55148dfc58767344e0",
+  "cand": "s:8988e79baf5708f342fb4d9dd60ce84e456b1e1a3d012ebcf673e3e8e32be868",
   "n": 1,
   "changedAt": "2026-10-02"
  },
  "CA": {
   "fails": 0,
-  "sig": "s:b681bb5554a207a53a454ebe79fe6b050f4fde0315270779a4f0f97fd5310fa0",
-  "cand": "s:052dd3a74279d76f60f62e5c45f729900a116d7be663bb716bdcc8725f75dd7e",
-  "n": 1
+  "sig": "s:052dd3a74279d76f60f62e5c45f729900a116d7be663bb716bdcc8725f75dd7e",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-11-29"
  },
  "JP": {
   "fails": 0,
@@ -68,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:016d4797b2d6417d284ab466e41ae064a1afa99ba5bd114a51368fb1a7f0edf9",
+  "cand": "s:753b56724bb9694dac60bf20f9c9f1d8555587cee630c526eb29dce3ae9a29d0",
   "n": 1
  },
  "NZ": {
@@ -123,10 +124,10 @@
  },
  "PE": {
   "fails": 0,
-  "sig": "s:7eb7f642598d07089fc3c1dec56c21e563bcdec3a24f7fe55fabe97b7b1860ac",
-  "cand": "s:d62a2ea16d741029725bc651b6a25ccb67ef1af68086a1bd7515b0ba467aaad8",
-  "n": 1,
-  "changedAt": "2026-11-19"
+  "sig": "s:d62a2ea16d741029725bc651b6a25ccb67ef1af68086a1bd7515b0ba467aaad8",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-11-29"
  },
  "SAC": {
   "fails": 0,
@@ -137,8 +138,8 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"db3c5c352d59e0dc4d5c9b17f0d929ed-gzip\"",
-  "cand": null,
-  "n": 0,
+  "cand": "h:\"c739ffb39de88ad586adf845cd01dd55-gzip\"",
+  "n": 1,
   "changedAt": "2026-11-25"
  },
  "AE": {
