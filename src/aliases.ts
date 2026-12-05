@@ -554,4 +554,13 @@ export const ALIASES: Record<string, string[][]> = {
   'steel wire rope': [['stranded','wire'],['ropes','steel'],['cables']],
   'copper tubes': [['tubes','pipes'],['copper']],
   'brass rods': [['bars','rods'],['copper','alloys']],
+  'solid state drive': [['semiconductor','media']],
+  'motherboard': [['motherboards']],
+  'diamond': [['diamonds','unworked'],['diamonds','worked']],
+  'flaxseed': [['linseed'],['flaxseed']],
+  'fresh apple': [['apples','fresh']],
+  'fresh banana': [['bananas','fresh'],['plantains']],
+  'fresh orange': [['oranges','fresh']],
+  'rum': [['tafia']],
+  'fireworks': [['fireworks']],
 };
