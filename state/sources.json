@@ -29,14 +29,14 @@
  "UK": {
   "fails": 0,
   "sig": "d:3628e02f8ca5e0a7239145fe76ee058f7f787ca8e30326a1108615c33c6e76d6",
-  "cand": null,
-  "n": 0,
+  "cand": "d:105982dd29b15e43c98247d9afa009e828b3d58409e52fbafb90834ee7284b01",
+  "n": 1,
   "changedAt": "2026-12-09"
  },
  "KR": {
   "fails": 0,
   "sig": "s:cfdcc883dfc837936ba0873811ae94b072acc58b399b075497c819042cad23fa",
-  "cand": "s:c2b4d105f22e5995c072b3bf8b8f19046a5c51831db7bf7a23c5051b1b229464",
+  "cand": "s:65823ee861cf6b792d371ac9681cec160ffff57c49f3b15a156b7dc23d9a475a",
   "n": 1,
   "changedAt": "2026-10-02"
  },
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:f031c5aefa87739b40c6126327ee051efb7047204f81105b1e8499889a0425db",
+  "cand": "s:25c092e440062182186910b1183aa4824cd781597df8e19520243b8660256b9f",
   "n": 1
  },
  "NZ": {
@@ -89,7 +89,7 @@
  "SG": {
   "fails": 0,
   "sig": "h:W/\"0ae4f6c08f893ed9b35783d57e55d30f\"",
-  "cand": "h:W/\"145591338c462f1044c1fe63188d3442\"",
+  "cand": "h:W/\"eadc63d0f6f9e80f6426783aa7c3767d\"",
   "n": 1,
   "changedAt": "2026-12-08"
  },
@@ -137,10 +137,10 @@
  },
  "CN": {
   "fails": 0,
-  "sig": "h:\"ab937afdbd8557683f55cf39837625dd-gzip\"",
-  "cand": "h:\"f39b2b5bee13110abef1d8fe0a33f75c-gzip\"",
-  "n": 1,
-  "changedAt": "2026-12-07"
+  "sig": "h:\"f39b2b5bee13110abef1d8fe0a33f75c-gzip\"",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-10"
  },
  "AE": {
   "fails": 8
