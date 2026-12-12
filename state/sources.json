@@ -8,10 +8,10 @@
  },
  "IN": {
   "fails": 0,
-  "sig": "h:Wed, 18 Nov 2026 11:36:10 GMT",
-  "cand": "h:Fri, 11 Dec 2026 08:31:59 GMT",
-  "n": 1,
-  "changedAt": "2026-12-09"
+  "sig": "h:Fri, 11 Dec 2026 08:31:59 GMT",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-12"
  },
  "US": {
   "fails": 0,
@@ -36,15 +36,15 @@
  "KR": {
   "fails": 0,
   "sig": "s:cfdcc883dfc837936ba0873811ae94b072acc58b399b075497c819042cad23fa",
-  "cand": "s:86dc30ffba05eb75e30e5d621738057f34767e4075d235a0087733b4df9615e3",
+  "cand": "s:9286eef2d72857d99cdb064366f09abcb1ab51478d8e68c179ea770b2111458b",
   "n": 1,
   "changedAt": "2026-10-02"
  },
  "CA": {
   "fails": 0,
   "sig": "s:052dd3a74279d76f60f62e5c45f729900a116d7be663bb716bdcc8725f75dd7e",
-  "cand": null,
-  "n": 0,
+  "cand": "s:58632f4a06a8fd6f651414e41e35a46fdfd664ccc38e03e44b03b7f7c827a87e",
+  "n": 1,
   "changedAt": "2026-11-29"
  },
  "JP": {
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:b490b46d38354e4fcba8c6995b21cdb5909424443f7debc9dd02d6a2d8d71673",
+  "cand": "s:7f71433220ecb7b31877ad4e71294fc15a432816808d7c4828ce86c1ca74860f",
   "n": 1
  },
  "NZ": {
@@ -88,10 +88,10 @@
  },
  "SG": {
   "fails": 0,
-  "sig": "h:W/\"0ae4f6c08f893ed9b35783d57e55d30f\"",
-  "cand": "h:W/\"f0e09d505a36c38b66123a75509abd5c\"",
-  "n": 1,
-  "changedAt": "2026-12-08"
+  "sig": "h:W/\"f0e09d505a36c38b66123a75509abd5c\"",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-12"
  },
  "IL": {
   "fails": 8
@@ -125,7 +125,7 @@
  "PE": {
   "fails": 0,
   "sig": "s:11360f1f8bb0c66fca5167bdba1268132dd1db786150ae4070d93b129788fb34",
-  "cand": "s:e0bd01783db2f81cfff7c49629571ec0ee8ca58d1c6a4ebc908a91f20625b9b6",
+  "cand": "s:552d1130e56872ea0e8670887ecb7ea8907bee1659283ca0da1d91682e8c305a",
   "n": 1,
   "changedAt": "2026-12-04"
  },
@@ -138,8 +138,8 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"f39b2b5bee13110abef1d8fe0a33f75c-gzip\"",
-  "cand": "h:\"ab937afdbd8557683f55cf39837625dd-gzip\"",
-  "n": 1,
+  "cand": null,
+  "n": 0,
   "changedAt": "2026-12-10"
  },
  "AE": {
