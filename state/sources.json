@@ -9,7 +9,7 @@
  "IN": {
   "fails": 0,
   "sig": "h:Fri, 11 Dec 2026 08:31:59 GMT",
-  "cand": "h:Fri, 11 Dec 2026 08:31:24 GMT",
+  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
   "n": 1,
   "changedAt": "2026-12-12"
  },
@@ -34,7 +34,7 @@
   "changedAt": "2026-12-11"
  },
  "KR": {
-  "fails": 0,
+  "fails": 1,
   "sig": "s:cfdcc883dfc837936ba0873811ae94b072acc58b399b075497c819042cad23fa",
   "cand": "s:9e4b46bc23d5b9ec791467cc2805f60d24c63f832437c188635f0ad3d7af762a",
   "n": 1,
@@ -69,15 +69,15 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:023db2164a5c57aa0d7eb4823fc6f72507af6e8275e48ebf58f8e10fbabe108d",
+  "cand": "s:e9968893089bcb2ae92a06c83a45c35a273d7453ad51a96a1e067069afe9fae5",
   "n": 1
  },
  "NZ": {
   "fails": 0,
-  "sig": "s:28fa5f06334106e4180a0c41935f219d472a9733b222a3fbbc692d6f76d54611",
-  "cand": "s:ce3dba3b69f717e54201f20772e2d506c8e3155d4ae783a8e54940fad3beec51",
-  "n": 1,
-  "changedAt": "2026-11-17"
+  "sig": "s:ce3dba3b69f717e54201f20772e2d506c8e3155d4ae783a8e54940fad3beec51",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-16"
  },
  "NO": {
   "fails": 0,
@@ -89,8 +89,8 @@
  "SG": {
   "fails": 0,
   "sig": "h:W/\"dcb4b04a395719b2d73ffaf16fdb3cba\"",
-  "cand": null,
-  "n": 0,
+  "cand": "h:W/\"1864b4c37e4917979045de839045977e\"",
+  "n": 1,
   "changedAt": "2026-12-15"
  },
  "IL": {
@@ -124,10 +124,10 @@
  },
  "PE": {
   "fails": 0,
-  "sig": "s:11360f1f8bb0c66fca5167bdba1268132dd1db786150ae4070d93b129788fb34",
-  "cand": "s:1c316d83f1fbba53ae2af3359560c6a531a4cdf80422b8f2949c659f1157d33b",
-  "n": 1,
-  "changedAt": "2026-12-04"
+  "sig": "s:1c316d83f1fbba53ae2af3359560c6a531a4cdf80422b8f2949c659f1157d33b",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-16"
  },
  "SAC": {
   "fails": 0,
@@ -138,7 +138,7 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"f39b2b5bee13110abef1d8fe0a33f75c-gzip\"",
-  "cand": "h:\"429b3797734e3fbb28366169364f7e66-gzip\"",
+  "cand": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
   "n": 1,
   "changedAt": "2026-12-10"
  },
