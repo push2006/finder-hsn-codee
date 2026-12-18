@@ -9,7 +9,7 @@
  "IN": {
   "fails": 0,
   "sig": "h:Fri, 11 Dec 2026 08:31:59 GMT",
-  "cand": "h:Wed, 16 Dec 2026 12:21:25 GMT",
+  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
   "n": 1,
   "changedAt": "2026-12-12"
  },
@@ -28,17 +28,17 @@
  },
  "UK": {
   "fails": 0,
-  "sig": "d:105982dd29b15e43c98247d9afa009e828b3d58409e52fbafb90834ee7284b01",
-  "cand": "d:616da425bc33ce7a51e480adedb7e696c59179027a651bdb7b318c9851d97e4b",
-  "n": 1,
-  "changedAt": "2026-12-11"
+  "sig": "d:616da425bc33ce7a51e480adedb7e696c59179027a651bdb7b318c9851d97e4b",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-18"
  },
  "KR": {
   "fails": 0,
-  "sig": "s:cfdcc883dfc837936ba0873811ae94b072acc58b399b075497c819042cad23fa",
-  "cand": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "n": 1,
-  "changedAt": "2026-10-02"
+  "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-18"
  },
  "CA": {
   "fails": 0,
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:8d0fc40b12cafdb3ab16a0319bd6cbea7a2ded53750bd39d391285cfef887f58",
+  "cand": "s:c09854347c2b1a7bba0d35b9e9176adffac5f07e2c90a0c788620e2ead130919",
   "n": 1
  },
  "NZ": {
@@ -89,8 +89,8 @@
  "SG": {
   "fails": 0,
   "sig": "h:W/\"1864b4c37e4917979045de839045977e\"",
-  "cand": null,
-  "n": 0,
+  "cand": "h:W/\"e825f67d90b0ea06b4f9901a5e83b4e3\"",
+  "n": 1,
   "changedAt": "2026-12-17"
  },
  "IL": {
@@ -125,8 +125,8 @@
  "PE": {
   "fails": 0,
   "sig": "s:1c316d83f1fbba53ae2af3359560c6a531a4cdf80422b8f2949c659f1157d33b",
-  "cand": null,
-  "n": 0,
+  "cand": "s:01b253845e515d4e98db3c3adea38d1f0893d4ac86204a6e00ffa4fdb87d2e36",
+  "n": 1,
   "changedAt": "2026-12-16"
  },
  "SAC": {
@@ -138,7 +138,7 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"f39b2b5bee13110abef1d8fe0a33f75c-gzip\"",
-  "cand": "h:\"b0c6ccca48095795d8a07a0f2617088a-gzip\"",
+  "cand": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
   "n": 1,
   "changedAt": "2026-12-10"
  },
