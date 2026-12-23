@@ -8,13 +8,13 @@
  },
  "IN": {
   "fails": 0,
-  "sig": "h:Wed, 16 Dec 2026 12:21:25 GMT",
-  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
-  "n": 1,
-  "changedAt": "2026-12-20"
+  "sig": "h:Wed, 16 Dec 2026 12:22:13 GMT",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-23"
  },
  "US": {
-  "fails": 0,
+  "fails": 1,
   "sig": "d:2d3e5d1287b24373e18fb449f7e8fc65969db820a2a0a40e879681fa8c2549ef",
   "cand": null,
   "n": 0,
@@ -29,14 +29,14 @@
  "UK": {
   "fails": 0,
   "sig": "d:616da425bc33ce7a51e480adedb7e696c59179027a651bdb7b318c9851d97e4b",
-  "cand": "d:5132d94b0ee08ec9102154b26a9c9d90928d90fa09992c99e352f752a70576f5",
+  "cand": "d:2f1bf27d7f5173e5614db0aa2c5d7ffaccccd64a17b9e622d24c5d00b7692b19",
   "n": 1,
   "changedAt": "2026-12-18"
  },
  "KR": {
-  "fails": 2,
+  "fails": 0,
   "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "cand": "s:14fbd0e06086d3c880ae56031504202a0f132c1a682e423307c4b9dcb47c5b01",
+  "cand": "s:592da0987b032594bbee01e8956f5e7c2ead2d00b8a515fc09ef007ef9bde7d5",
   "n": 1,
   "changedAt": "2026-12-18"
  },
@@ -60,7 +60,7 @@
   "n": 0
  },
  "BR": {
-  "fails": 2,
+  "fails": 0,
   "sig": "d:753faa8a4b0d0c0b1e35c3c76a8d42bd5559e14864208abfa2dddd5bb6a7f28b",
   "cand": null,
   "n": 0,
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:22944e41329ec2fbd9657e617af7c409eb6a9bab9a7cd5e8dd0a3855b8264982",
+  "cand": "s:6233732bf7a1e87781c743f9e789198dadffbacea24056137e4f0de020caddea",
   "n": 1
  },
  "NZ": {
@@ -89,7 +89,7 @@
  "SG": {
   "fails": 0,
   "sig": "h:W/\"e825f67d90b0ea06b4f9901a5e83b4e3\"",
-  "cand": "h:W/\"99dc6ea175ebb4be37444133d89df3f0\"",
+  "cand": "h:W/\"04424f51a233a84e5955b101d5070916\"",
   "n": 1,
   "changedAt": "2026-12-19"
  },
@@ -110,7 +110,7 @@
   "changedAt": "2026-12-15"
  },
  "HK": {
-  "fails": 1,
+  "fails": 0,
   "sig": "s:d296089fba536861fa943e5a37f8f09368419412eff0adec09a0520e5739dfe1",
   "cand": null,
   "n": 0
@@ -125,8 +125,8 @@
  "PE": {
   "fails": 0,
   "sig": "s:c6a940bc62e0d66f6a1bc64eed08b36d7fe626c19683e26c008839339ab9b422",
-  "cand": null,
-  "n": 0,
+  "cand": "s:a7c540671325a6d8014b1c506593a93b3625f1bae3db041f16e9819dc131f6d1",
+  "n": 1,
   "changedAt": "2026-12-20"
  },
  "SAC": {
@@ -138,7 +138,7 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"429b3797734e3fbb28366169364f7e66-gzip\"",
-  "cand": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
+  "cand": "h:\"e01427f1edb344c93e61d77d39471385-gzip\"",
   "n": 1,
   "changedAt": "2026-12-21"
  },
