@@ -8,10 +8,10 @@
  },
  "IN": {
   "fails": 0,
-  "sig": "h:Wed, 16 Dec 2026 12:21:25 GMT",
-  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
-  "n": 1,
-  "changedAt": "2026-12-25"
+  "sig": "h:Wed, 16 Dec 2026 12:22:13 GMT",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-27"
  },
  "US": {
   "fails": 0,
@@ -21,10 +21,10 @@
   "changedAt": "2026-09-29"
  },
  "EU": {
-  "fails": 1,
+  "fails": 0,
   "sig": "s:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "cand": "s:bb76f82c1ce649eb496b0fb7d1e1ce7e9e7062077c5d454b2592020aaffa0142",
-  "n": 1
+  "cand": null,
+  "n": 0
  },
  "UK": {
   "fails": 0,
@@ -36,7 +36,7 @@
  "KR": {
   "fails": 0,
   "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "cand": "s:f4b74bdb9a80596c452a9f044dcde8548d768e79226e5dba529efad70a404662",
+  "cand": "s:ecdd32a9c8b2cdfaad6b29737c52808783aed323f27260852285e3ee1c340656",
   "n": 1,
   "changedAt": "2026-12-18"
  },
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:9516ae441fe11855484f000a5874a16b1d5f72ef3540b458f2b7c8fc212df84e",
+  "cand": "s:5b3c1f534cdbad584d3e3e0ab951b121101e149dc589a1c08b5aee397dcbe560",
   "n": 1
  },
  "NZ": {
@@ -138,8 +138,8 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
-  "cand": null,
-  "n": 0,
+  "cand": "h:\"b0c6ccca48095795d8a07a0f2617088a-gzip\"",
+  "n": 1,
   "changedAt": "2026-12-26"
  },
  "AE": {
