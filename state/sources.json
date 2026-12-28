@@ -9,8 +9,8 @@
  "IN": {
   "fails": 0,
   "sig": "h:Wed, 16 Dec 2026 12:22:13 GMT",
-  "cand": null,
-  "n": 0,
+  "cand": "h:Wed, 16 Dec 2026 12:21:25 GMT",
+  "n": 1,
   "changedAt": "2026-12-27"
  },
  "US": {
@@ -36,7 +36,7 @@
  "KR": {
   "fails": 0,
   "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "cand": "s:ecdd32a9c8b2cdfaad6b29737c52808783aed323f27260852285e3ee1c340656",
+  "cand": "s:ac8d3d7be069194c1ae4add4b55ae26375fcf79826a690ea5569194c01afc2d2",
   "n": 1,
   "changedAt": "2026-12-18"
  },
@@ -69,7 +69,7 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:5b3c1f534cdbad584d3e3e0ab951b121101e149dc589a1c08b5aee397dcbe560",
+  "cand": "s:3cf2d309aaa49a3d7ce0f2697e8eca65e049b878178c000ab1e0aa23003d52a3",
   "n": 1
  },
  "NZ": {
@@ -138,7 +138,7 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
-  "cand": "h:\"b0c6ccca48095795d8a07a0f2617088a-gzip\"",
+  "cand": "h:\"e01427f1edb344c93e61d77d39471385-gzip\"",
   "n": 1,
   "changedAt": "2026-12-26"
  },
