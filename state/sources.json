@@ -9,8 +9,8 @@
  "IN": {
   "fails": 0,
   "sig": "h:Wed, 16 Dec 2026 12:21:25 GMT",
-  "cand": null,
-  "n": 0,
+  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
+  "n": 1,
   "changedAt": "2026-12-29"
  },
  "US": {
@@ -36,7 +36,7 @@
  "KR": {
   "fails": 0,
   "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "cand": "s:a6c923b021c093a736e4927330fb94c1635973558a43796c528454852dae3f9c",
+  "cand": "s:d26582c0701e4d50f888ecfe25b06be7e420f422f838054b542ee63a6a403490",
   "n": 1,
   "changedAt": "2026-12-18"
  },
@@ -60,7 +60,7 @@
   "n": 0
  },
  "BR": {
-  "fails": 1,
+  "fails": 0,
   "sig": "d:753faa8a4b0d0c0b1e35c3c76a8d42bd5559e14864208abfa2dddd5bb6a7f28b",
   "cand": null,
   "n": 0,
@@ -69,14 +69,14 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:46a0c91027ee7af05ee55700cfe269ad87e61339cbe3cfe77e4ec0c7302b0e44",
+  "cand": "s:7dfe5a5a4bf3c1df2c7edeca2ece8766bb71290ec0b34e869ffe075a983eb0e0",
   "n": 1
  },
  "NZ": {
   "fails": 0,
   "sig": "s:3fe36b3881fc68acd3dc00fedd266d6b573f96cb3963e692dd07ecaab2047b39",
-  "cand": null,
-  "n": 0,
+  "cand": "s:5310e42609a04dcec16f812e3c0a5f4d92c54fb32b53b267809295ddd5f54f66",
+  "n": 1,
   "changedAt": "2026-12-25"
  },
  "NO": {
@@ -89,7 +89,7 @@
  "SG": {
   "fails": 0,
   "sig": "h:W/\"04424f51a233a84e5955b101d5070916\"",
-  "cand": "h:W/\"61f8506c33e46e6796ba170169ef602c\"",
+  "cand": "h:W/\"c86075077a1aa299130fce62a08785f7\"",
   "n": 1,
   "changedAt": "2026-12-24"
  },
@@ -124,10 +124,10 @@
  },
  "PE": {
   "fails": 0,
-  "sig": "s:a7c540671325a6d8014b1c506593a93b3625f1bae3db041f16e9819dc131f6d1",
-  "cand": "s:648ace17ff3ea88a0c6cfda470b87f5ab29ed5afeadff0b3a1a31b590cfbd3df",
-  "n": 1,
-  "changedAt": "2026-12-24"
+  "sig": "s:648ace17ff3ea88a0c6cfda470b87f5ab29ed5afeadff0b3a1a31b590cfbd3df",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2026-12-31"
  },
  "SAC": {
   "fails": 0,
@@ -138,8 +138,8 @@
  "CN": {
   "fails": 0,
   "sig": "h:\"52652d6d554297d7fbb170213e8a24a9-gzip\"",
-  "cand": "h:\"429b3797734e3fbb28366169364f7e66-gzip\"",
-  "n": 1,
+  "cand": null,
+  "n": 0,
   "changedAt": "2026-12-26"
  },
  "AE": {
