@@ -9,12 +9,12 @@
  "IN": {
   "fails": 0,
   "sig": "h:Wed, 16 Dec 2026 12:21:25 GMT",
-  "cand": "h:Wed, 16 Dec 2026 12:22:13 GMT",
-  "n": 1,
+  "cand": null,
+  "n": 0,
   "changedAt": "2026-12-29"
  },
  "US": {
-  "fails": 0,
+  "fails": 1,
   "sig": "d:2d3e5d1287b24373e18fb449f7e8fc65969db820a2a0a40e879681fa8c2549ef",
   "cand": null,
   "n": 0,
@@ -36,7 +36,7 @@
  "KR": {
   "fails": 0,
   "sig": "s:57d1e38c2d0793e5792803e297fbcbdaee17a5a4bb6763385db7d851452617bf",
-  "cand": "s:d26582c0701e4d50f888ecfe25b06be7e420f422f838054b542ee63a6a403490",
+  "cand": "s:c317d4ad5ea43904ed9e8e8bba4389001952255beacf0c91b32689696b6a9adb",
   "n": 1,
   "changedAt": "2026-12-18"
  },
@@ -69,27 +69,27 @@
  "TW": {
   "fails": 0,
   "sig": "s:43a6f1a482830b3cb9715f6d63e9fed51809e152c5537174ed6414be3c8aed30",
-  "cand": "s:7dfe5a5a4bf3c1df2c7edeca2ece8766bb71290ec0b34e869ffe075a983eb0e0",
+  "cand": "s:1006768c4d22e8eac9909c99c8383300f96f1c8c4ea7ae83e519b76cb2fa7ad7",
   "n": 1
  },
  "NZ": {
   "fails": 0,
-  "sig": "s:3fe36b3881fc68acd3dc00fedd266d6b573f96cb3963e692dd07ecaab2047b39",
-  "cand": "s:5310e42609a04dcec16f812e3c0a5f4d92c54fb32b53b267809295ddd5f54f66",
-  "n": 1,
-  "changedAt": "2026-12-25"
+  "sig": "s:5310e42609a04dcec16f812e3c0a5f4d92c54fb32b53b267809295ddd5f54f66",
+  "cand": null,
+  "n": 0,
+  "changedAt": "2027-01-01"
  },
  "NO": {
   "fails": 0,
   "sig": "s:e749a0d48f91a89164b9af4c7f4634a79267a4c4d3b92b10ab5e3961c3690b24",
-  "cand": null,
-  "n": 0,
+  "cand": "s:a621a2f39ec65066ea021c70dcbe249dea4b19a0e90cbac1fee99cc3c7df5f92",
+  "n": 1,
   "changedAt": "2026-11-02"
  },
  "SG": {
   "fails": 0,
   "sig": "h:W/\"04424f51a233a84e5955b101d5070916\"",
-  "cand": "h:W/\"c86075077a1aa299130fce62a08785f7\"",
+  "cand": "h:W/\"41c05d57fa2b5ddb951e7cfb4910db2a\"",
   "n": 1,
   "changedAt": "2026-12-24"
  },
@@ -118,15 +118,15 @@
  "ZA": {
   "fails": 0,
   "sig": "h:\"6af5ba8e-2b87cc\"",
-  "cand": null,
-  "n": 0,
+  "cand": "h:\"6b375751-2bcaef\"",
+  "n": 1,
   "changedAt": "2026-11-14"
  },
  "PE": {
   "fails": 0,
   "sig": "s:648ace17ff3ea88a0c6cfda470b87f5ab29ed5afeadff0b3a1a31b590cfbd3df",
-  "cand": null,
-  "n": 0,
+  "cand": "s:7a21f479ff0c013d2828fc8fb9af0ef7ba77a56051e503914331ed18592d747e",
+  "n": 1,
   "changedAt": "2026-12-31"
  },
  "SAC": {
